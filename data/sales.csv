@@ -1,0 +1,293 @@
+date,receipt_no,product,category,quantity,unit_price
+01/11/2026,R0001,Mineral water 1.5L (carton of 12),Drinks,6,9.90
+01/11/2026,R0001,Cooking oil 5kg,Groceries,1,29.90
+01/11/2026,R0001,Bread loaf,Fresh,2,3.90
+01/11/2026,R0002,Sawi (per kg),Fresh,2,6.00
+01/11/2026,R0003,Cooking oil 5kg,Groceries,2,29.90
+01/11/2026,R0004,Mineral water 500ml (carton of 24),Drinks,1,12.50
+01/11/2026,R0004,Bread loaf,Fresh,1,3.90
+02/11/2026,R0005,Cooking oil 5kg,Groceries,1,29.90
+02/11/2026,R0005,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+02/11/2026,R0006,Mineral water 500ml (carton of 24),Drinks,3,12.50
+02/11/2026,R0006,Rice 10kg,Groceries,2,32.00
+02/11/2026,R0007,Milo 1kg,Drinks,1,26.90
+02/11/2026,R0007,Mineral water 500ml (carton of 24),Drinks,3,12.50
+02/11/2026,R0007,Rice 10kg,Groceries,1,32.00
+02/11/2026,R0008,Cooking oil 5kg,Groceries,1,29.90
+02/11/2026,R0008,Mineral water 1.5L (carton of 12),Drinks,5,9.90
+02/11/2026,R0008,Eggs (tray of 30),Fresh,1,13.50
+03/11/2026,R0009,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+03/11/2026,R0009,Mineral water 500ml (carton of 24),Drinks,4,12.50
+03/11/2026,R0009,Delivery to office,Services,1,10.00
+03/11/2026,R0010,Sawi (per kg),Fresh,1,6.00
+03/11/2026,R0010,Milo 1kg,Drinks,1,26.90
+03/11/2026,R0010,Rice 10kg,Groceries,1,32.00
+03/11/2026,R0011,Rice 10kg,Groceries,1,32.00
+03/11/2026,R0011,Teh tarik 3-in-1 (pack of 15),Drinks,2,11.50
+03/11/2026,R0011,Milo 1kg,Drinks,1,26.90
+03/11/2026,R0011,Delivery to office,Services,1,10.00
+04/11/2026,R0012,Rice 10kg,Groceries,2,32.00
+04/11/2026,R0012,Mineral water 1.5L (carton of 12),Drinks,4,9.90
+04/11/2026,R0013,Sawi (per kg),Fresh,2,6.00
+04/11/2026,R0013,Instant noodles (pack of 5),Groceries,3,4.60
+04/11/2026,R0013,Sugar 1kg,Groceries,4,2.85
+04/11/2026,R0014,Mineral water 500ml (carton of 24),Drinks,4,12.50
+04/11/2026,R0014,Instant noodles (pack of 5),Groceries,5,4.60
+05/11/2026,R0015,Sugar 1kg,Groceries,3,2.85
+05/11/2026,R0015,Bread loaf,Fresh,2,3.90
+05/11/2026,R0015,Delivery to office,Services,1,10.00
+05/11/2026,R0016,Instant noodles (pack of 5),Groceries,2,4.60
+05/11/2026,R0017,Teh tarik 3-in-1 (pack of 15),Drinks,2,11.50
+05/11/2026,R0017,Instant noodles (pack of 5),Groceries,3,4.60
+05/11/2026,R0018,Eggs (tray of 30),Fresh,1,13.50
+05/11/2026,R0018,Rice 10kg,Groceries,1,32.00
+05/11/2026,R0018,Milo 1kg,Drinks,1,26.90
+05/11/2026,R0019,Teh tarik 3-in-1 (pack of 15),Drinks,2,11.50
+05/11/2026,R0019,Instant noodles (pack of 5),Groceries,2,4.60
+05/11/2026,R0019,Mineral water 1.5L (carton of 12),Drinks,1,9.90
+05/11/2026,R0020,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+05/11/2026,R0020,Delivery to office,Services,1,10.00
+06/11/2026,R0021,Sugar 1kg,Groceries,2,2.85
+06/11/2026,R0021,Rice 10kg,Groceries,2,32.00
+06/11/2026,R0021,Instant noodles (pack of 5),Groceries,5,4.60
+06/11/2026,R0022,Teh tarik 3-in-1 (pack of 15),Drinks,3,11.50
+06/11/2026,R0023,Eggs (tray of 30),Fresh,1,13.50
+06/11/2026,R0023,Instant noodles (pack of 5),Groceries,5,4.60
+06/11/2026,R0023,Water dispenser servicing,Services,1,35.00
+06/11/2026,R0024,Cooking oil 5kg,Groceries,1,29.90
+06/11/2026,R0024,Mineral water 500ml (carton of 24),Drinks,1,12.50
+06/11/2026,R0025,Sawi (per kg),Fresh,1.25,6.00
+06/11/2026,R0026,Mineral water 1.5L (carton of 12),Drinks,6,9.90
+07/11/2026,R0027,Eggs (tray of 30),Fresh,2,13.50
+07/11/2026,R0027,Cooking oil 5kg,Groceries,2,29.90
+07/11/2026,R0027,Rice 10kg,Groceries,2,32.00
+07/11/2026,R0027,Water dispenser servicing,Services,1,35.00
+07/11/2026,R0028,Milo 1kg,Drinks,2,26.90
+07/11/2026,R0029,Instant noodles (pack of 5),Groceries,2,4.60
+07/11/2026,R0029,Eggs (tray of 30),Fresh,2,13.50
+07/11/2026,R0030,Rice 10kg,Groceries,1,32.00
+07/11/2026,R0031,Rice 10kg,Groceries,1,32.00
+07/11/2026,RF001,Cooking oil 5kg,Groceries,-1,29.90
+08/11/2026,R0032,Milo 1kg,Drinks,2,26.90
+08/11/2026,R0032,Delivery to office,Services,1,10.00
+08/11/2026,R0033,Milo 1kg,Drinks,1,26.90
+08/11/2026,R0033,Eggs (tray of 30),Fresh,2,13.50
+08/11/2026,R0033,Mineral water 500ml (carton of 24),Drinks,1,12.50
+08/11/2026,R0034,Rice 10kg,Groceries,1,32.00
+08/11/2026,R0034,Milo 1kg,Drinks,2,26.90
+08/11/2026,R0035,Sugar 1kg,Groceries,1,2.85
+08/11/2026,R0035,Sawi (per kg),Fresh,1.5,6.00
+08/11/2026,R0035,Eggs (tray of 30),Fresh,1,13.50
+09/11/2026,R0036,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+09/11/2026,R0036,Delivery to office,Services,1,10.00
+09/11/2026,R0037,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+09/11/2026,R0037,Mineral water 1.5L (carton of 12),Drinks,3,9.90
+09/11/2026,R0038,Cooking oil 5kg,Groceries,1,29.90
+10/11/2026,R0039,Sawi (per kg),Fresh,1.5,6.00
+10/11/2026,R0040,Mineral water 1.5L (carton of 12),Drinks,4,9.90
+10/11/2026,R0040,Rice 10kg,Groceries,2,32.00
+10/11/2026,R0041,Sawi (per kg),Fresh,2,6.00
+11/11/2026,R0042,Cooking oil 5kg,Groceries,2,29.90
+11/11/2026,R0043,Bread loaf,Fresh,1,3.90
+11/11/2026,R0044,Cooking oil 5kg,Groceries,1,29.90
+11/11/2026,R0044,Sugar 1kg,Groceries,2,2.85
+11/11/2026,R0044,Rice 10kg,Groceries,2,32.00
+11/11/2026,R0045,Cooking oil 5kg,Groceries,2,29.90
+11/11/2026,R0045,Sawi (per kg),Fresh,1.25,6.00
+11/11/2026,R0046,Bread loaf,Fresh,2,3.90
+11/11/2026,R0046,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+11/11/2026,R0046,Mineral water 1.5L (carton of 12),Drinks,6,9.90
+11/11/2026,R0047,Eggs (tray of 30),Fresh,2,13.50
+11/11/2026,R0047,Mineral water 1.5L (carton of 12),Drinks,3,9.90
+11/11/2026,R0047,Delivery to office,Services,1,10.00
+12/11/2026,R0048,Mineral water 1.5L (carton of 12),Drinks,2,9.90
+12/11/2026,R0049,Sawi (per kg),Fresh,0.75,6.00
+12/11/2026,R0049,Rice 10kg,Groceries,2,32.00
+12/11/2026,R0049,Mineral water 1.5L (carton of 12),Drinks,1,9.90
+12/11/2026,R0050,Instant noodles (pack of 5),Groceries,5,4.60
+12/11/2026,R0050,Teh tarik 3-in-1 (pack of 15),Drinks,2,11.50
+13/11/2026,R0051,Bread loaf,Fresh,3,3.90
+13/11/2026,R0051,Mineral water 1.5L (carton of 12),Drinks,3,9.90
+13/11/2026,R0051,Rice 10kg,Groceries,1,32.00
+13/11/2026,R0052,Eggs (tray of 30),Fresh,2,13.50
+13/11/2026,R0053,Rice 10kg,Groceries,1,32.00
+13/11/2026,R0054,Mineral water 500ml (carton of 24),Drinks,2,12.50
+13/11/2026,R0054,Delivery to office,Services,1,10.00
+13/11/2026,R0055,Teh tarik 3-in-1 (pack of 15),Drinks,3,11.50
+13/11/2026,R0055,Milo 1kg,Drinks,2,26.90
+13/11/2026,R0055,Delivery to office,Services,1,10.00
+13/11/2026,R0056,Bread loaf,Fresh,3,3.90
+14/11/2026,R0057,Bread loaf,Fresh,1,3.90
+14/11/2026,R0057,Sawi (per kg),Fresh,1.5,6.00
+14/11/2026,R0058,Sawi (per kg),Fresh,1.25,6.00
+14/11/2026,R0058,Eggs (tray of 30),Fresh,2,13.50
+14/11/2026,R0058,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+14/11/2026,R0059,Teh tarik 3-in-1 (pack of 15),Drinks,3,11.50
+14/11/2026,R0059,Rice 10kg,Groceries,2,32.00
+14/11/2026,RF002,Eggs (tray of 30),Fresh,-1,13.50
+15/11/2026,R0060,Cooking oil 5kg,Groceries,1,29.90
+15/11/2026,R0060,Rice 10kg,Groceries,2,32.00
+15/11/2026,R0061,Eggs (tray of 30),Fresh,1,13.50
+15/11/2026,R0061,Delivery to office,Services,1,10.00
+15/11/2026,R0062,Rice 10kg,Groceries,1,32.00
+16/11/2026,R0063,Sugar 1kg,Groceries,2,2.85
+16/11/2026,R0063,Milo 1kg,Drinks,2,26.90
+16/11/2026,R0063,Delivery to office,Services,1,10.00
+16/11/2026,R0064,Eggs (tray of 30),Fresh,2,13.50
+16/11/2026,R0064,Sawi (per kg),Fresh,1.25,6.00
+16/11/2026,R0065,Milo 1kg,Drinks,2,26.90
+16/11/2026,R0066,Sugar 1kg,Groceries,3,2.85
+17/11/2026,R0067,Sawi (per kg),Fresh,1.25,6.00
+17/11/2026,R0067,Delivery to office,Services,1,10.00
+17/11/2026,R0068,Bread loaf,Fresh,2,3.90
+17/11/2026,R0068,Sawi (per kg),Fresh,1.25,6.00
+17/11/2026,R0068,Sugar 1kg,Groceries,1,2.85
+17/11/2026,R0069,Milo 1kg,Drinks,2,26.90
+17/11/2026,R0069,Delivery to office,Services,1,10.00
+17/11/2026,R0070,Mineral water 500ml (carton of 24),Drinks,2,12.50
+17/11/2026,R0070,Cooking oil 5kg,Groceries,1,29.90
+17/11/2026,R0070,Sawi (per kg),Fresh,1.25,6.00
+17/11/2026,R0071,Cooking oil 5kg,Groceries,2,29.90
+17/11/2026,R0071,Instant noodles (pack of 5),Groceries,5,4.60
+17/11/2026,R0071,Sawi (per kg),Fresh,0.5,6.00
+17/11/2026,R0072,Cooking oil 5kg,Groceries,1,29.90
+17/11/2026,R0072,Delivery to office,Services,1,10.00
+18/11/2026,R0073,Cooking oil 5kg,Groceries,2,29.90
+18/11/2026,R0073,Mineral water 500ml (carton of 24),Drinks,1,12.50
+18/11/2026,R0073,Delivery to office,Services,1,10.00
+18/11/2026,R0074,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+18/11/2026,R0074,Sugar 1kg,Groceries,1,2.85
+18/11/2026,R0075,Mineral water 500ml (carton of 24),Drinks,1,12.50
+18/11/2026,R0075,Eggs (tray of 30),Fresh,2,13.50
+18/11/2026,R0075,Delivery to office,Services,1,10.00
+18/11/2026,R0075,Water dispenser servicing,Services,1,35.00
+18/11/2026,R0076,Sugar 1kg,Groceries,1,2.85
+18/11/2026,R0076,Cooking oil 5kg,Groceries,2,29.90
+18/11/2026,R0076,Delivery to office,Services,1,10.00
+18/11/2026,R0077,Sugar 1kg,Groceries,1,2.85
+18/11/2026,R0078,Instant noodles (pack of 5),Groceries,2,4.60
+18/11/2026,R0078,Rice 10kg,Groceries,2,32.00
+19/11/2026,R0079,Instant noodles (pack of 5),Groceries,3,4.60
+19/11/2026,R0079,Rice 10kg,Groceries,2,32.00
+19/11/2026,R0080,Teh tarik 3-in-1 (pack of 15),Drinks,3,11.50
+19/11/2026,R0081,Teh tarik 3-in-1 (pack of 15),Drinks,2,11.50
+19/11/2026,R0081,Mineral water 500ml (carton of 24),Drinks,2,12.50
+19/11/2026,R0081,Bread loaf,Fresh,3,3.90
+19/11/2026,R0082,Rice 10kg,Groceries,1,32.00
+19/11/2026,R0082,Milo 1kg,Drinks,2,26.90
+20/11/2026,R0083,Sugar 1kg,Groceries,1,2.85
+20/11/2026,R0083,Delivery to office,Services,1,10.00
+20/11/2026,R0084,Mineral water 1.5L (carton of 12),Drinks,4,9.90
+20/11/2026,R0084,Sugar 1kg,Groceries,1,2.85
+20/11/2026,R0085,Mineral water 1.5L (carton of 12),Drinks,1,9.90
+20/11/2026,R0085,Mineral water 500ml (carton of 24),Drinks,1,12.50
+20/11/2026,R0085,Milo 1kg,Drinks,1,26.90
+20/11/2026,R0086,Instant noodles (pack of 5),Groceries,2,4.60
+20/11/2026,R0086,Rice 10kg,Groceries,2,32.00
+21/11/2026,R0087,Mineral water 1.5L (carton of 12),Drinks,5,9.90
+21/11/2026,R0087,Sawi (per kg),Fresh,0.5,6.00
+21/11/2026,R0087,Eggs (tray of 30),Fresh,1,13.50
+21/11/2026,R0088,Eggs (tray of 30),Fresh,2,13.50
+21/11/2026,R0088,Mineral water 500ml (carton of 24),Drinks,4,12.50
+21/11/2026,R0088,Mineral water 1.5L (carton of 12),Drinks,2,9.90
+21/11/2026,R0089,Bread loaf,Fresh,1,3.90
+21/11/2026,R0089,Sawi (per kg),Fresh,0.5,6.00
+21/11/2026,R0090,Bread loaf,Fresh,2,3.90
+21/11/2026,RF003,Milo 1kg,Drinks,-1,26.90
+22/11/2026,R0091,Cooking oil 5kg,Groceries,1,29.90
+22/11/2026,R0092,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+22/11/2026,R0092,Sugar 1kg,Groceries,1,2.85
+22/11/2026,R0093,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+22/11/2026,R0093,Bread loaf,Fresh,2,3.90
+22/11/2026,R0094,Sugar 1kg,Groceries,3,2.85
+22/11/2026,R0094,Delivery to office,Services,1,10.00
+22/11/2026,R0095,Instant noodles (pack of 5),Groceries,4,4.60
+22/11/2026,R0095,Milo 1kg,Drinks,2,26.90
+23/11/2026,R0096,Milo 1kg,Drinks,2,26.90
+23/11/2026,R0096,Mineral water 1.5L (carton of 12),Drinks,1,9.90
+23/11/2026,R0096,Sawi (per kg),Fresh,0.5,6.00
+23/11/2026,R0096,Delivery to office,Services,1,10.00
+23/11/2026,R0097,Sawi (per kg),Fresh,1.5,6.00
+23/11/2026,R0097,Mineral water 500ml (carton of 24),Drinks,1,12.50
+23/11/2026,R0097,Mineral water 1.5L (carton of 12),Drinks,1,9.90
+23/11/2026,R0098,Rice 10kg,Groceries,1,32.00
+23/11/2026,R0098,Milo 1kg,Drinks,2,26.90
+23/11/2026,R0099,Sugar 1kg,Groceries,1,2.85
+23/11/2026,R0100,Sugar 1kg,Groceries,4,2.85
+23/11/2026,R0100,Milo 1kg,Drinks,2,26.90
+24/11/2026,R0101,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+24/11/2026,R0101,Mineral water 500ml (carton of 24),Drinks,2,12.50
+24/11/2026,R0101,Mineral water 1.5L (carton of 12),Drinks,4,9.90
+24/11/2026,R0102,Teh tarik 3-in-1 (pack of 15),Drinks,3,11.50
+24/11/2026,R0103,Mineral water 500ml (carton of 24),Drinks,4,12.50
+24/11/2026,R0103,Delivery to office,Services,1,10.00
+24/11/2026,R0104,Bread loaf,Fresh,2,3.90
+24/11/2026,R0104,Delivery to office,Services,1,10.00
+25/11/2026,R0105,Sawi (per kg),Fresh,2,6.00
+25/11/2026,R0105,Cooking oil 5kg,Groceries,2,29.90
+25/11/2026,R0105,Eggs (tray of 30),Fresh,1,13.50
+25/11/2026,R0106,Mineral water 500ml (carton of 24),Drinks,4,12.50
+25/11/2026,R0106,Eggs (tray of 30),Fresh,1,13.50
+25/11/2026,R0107,Sugar 1kg,Groceries,4,2.85
+25/11/2026,R0107,Mineral water 500ml (carton of 24),Drinks,1,12.50
+25/11/2026,R0107,Eggs (tray of 30),Fresh,2,13.50
+25/11/2026,R0107,Delivery to office,Services,1,10.00
+26/11/2026,R0108,Sugar 1kg,Groceries,2,2.85
+26/11/2026,R0108,Mineral water 1.5L (carton of 12),Drinks,4,9.90
+26/11/2026,R0108,Sawi (per kg),Fresh,1,6.00
+26/11/2026,R0108,Delivery to office,Services,1,10.00
+26/11/2026,R0109,Cooking oil 5kg,Groceries,2,29.90
+26/11/2026,R0109,Sawi (per kg),Fresh,1,6.00
+26/11/2026,R0109,Instant noodles (pack of 5),Groceries,3,4.60
+26/11/2026,R0110,Milo 1kg,Drinks,2,26.90
+26/11/2026,R0111,Sawi (per kg),Fresh,0.75,6.00
+26/11/2026,R0111,Cooking oil 5kg,Groceries,1,29.90
+26/11/2026,R0111,Delivery to office,Services,1,10.00
+26/11/2026,R0112,Mineral water 500ml (carton of 24),Drinks,1,12.50
+26/11/2026,RF004,Mineral water 1.5L (carton of 12),Drinks,-2,9.90
+27/11/2026,R0113,Mineral water 1.5L (carton of 12),Drinks,6,9.90
+27/11/2026,R0113,Rice 10kg,Groceries,1,32.00
+27/11/2026,R0113,Teh tarik 3-in-1 (pack of 15),Drinks,3,11.50
+27/11/2026,R0113,Delivery to office,Services,1,10.00
+27/11/2026,R0113,Water dispenser servicing,Services,1,35.00
+27/11/2026,R0114,Milo 1kg,Drinks,1,26.90
+27/11/2026,R0115,Sugar 1kg,Groceries,1,2.85
+27/11/2026,R0115,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+27/11/2026,R0115,Delivery to office,Services,1,10.00
+27/11/2026,R0115,Water dispenser servicing,Services,1,35.00
+27/11/2026,R0116,Bread loaf,Fresh,3,3.90
+27/11/2026,R0117,Mineral water 500ml (carton of 24),Drinks,4,12.50
+27/11/2026,R0118,Milo 1kg,Drinks,2,26.90
+27/11/2026,R0118,Mineral water 1.5L (carton of 12),Drinks,3,9.90
+27/11/2026,R0118,Sugar 1kg,Groceries,2,2.85
+28/11/2026,R0119,Teh tarik 3-in-1 (pack of 15),Drinks,1,11.50
+28/11/2026,R0120,Mineral water 1.5L (carton of 12),Drinks,3,9.90
+28/11/2026,R0120,Rice 10kg,Groceries,2,32.00
+28/11/2026,R0120,Delivery to office,Services,1,10.00
+28/11/2026,R0121,Sugar 1kg,Groceries,1,2.85
+28/11/2026,R0121,Cooking oil 5kg,Groceries,1,29.90
+29/11/2026,R0122,Instant noodles (pack of 5),Groceries,4,4.60
+29/11/2026,R0122,Teh tarik 3-in-1 (pack of 15),Drinks,3,11.50
+29/11/2026,R0122,Sawi (per kg),Fresh,0.75,6.00
+29/11/2026,R0123,Instant noodles (pack of 5),Groceries,3,4.60
+29/11/2026,R0124,Sugar 1kg,Groceries,4,2.85
+29/11/2026,R0125,Cooking oil 5kg,Groceries,1,29.90
+29/11/2026,R0125,Eggs (tray of 30),Fresh,2,13.50
+29/11/2026,R0126,Sawi (per kg),Fresh,1.25,6.00
+29/11/2026,R0126,Sugar 1kg,Groceries,4,2.85
+29/11/2026,R0126,Water dispenser servicing,Services,1,35.00
+30/11/2026,R0127,Rice 10kg,Groceries,2,32.00
+30/11/2026,R0127,Bread loaf,Fresh,1,3.90
+30/11/2026,R0127,Sugar 1kg,Groceries,4,2.85
+30/11/2026,R0128,Mineral water 1.5L (carton of 12),Drinks,3,9.90
+30/11/2026,R0128,Eggs (tray of 30),Fresh,2,13.50
+30/11/2026,R0129,Eggs (tray of 30),Fresh,1,13.50
+30/11/2026,R0130,Instant noodles (pack of 5),Groceries,4,4.60
+30/11/2026,R0130,Sawi (per kg),Fresh,2,6.00
+30/11/2026,R0130,Bread loaf,Fresh,1,3.90
+30/11/2026,R0130,Delivery to office,Services,1,10.00
+30/11/2026,R0131,Rice 10kg,Groceries,1,32.00
+30/11/2026,R0131,Bread loaf,Fresh,2,3.90
+01/12/2026,R0132,Bread loaf,Fresh,2,3.90
+01/12/2026,R0132,Milo 1kg,Drinks,1,26.90
+01/12/2026,R0133,Rice 10kg,Groceries,1,32.00

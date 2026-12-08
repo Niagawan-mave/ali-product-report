@@ -1,0 +1,11 @@
+{
+  "name": "ali-product-report",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Practice repository for Niagawan interns: Ali's product analysis report.",
+  "type": "module",
+  "scripts": {
+    "start": "node serve.js",
+    "test": "node --test"
+  }
+}
