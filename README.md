@@ -17,10 +17,12 @@ You have **2 hours**. There's no right or wrong: show your lead what you finish.
    - Refunds: the total of every refund line, shown as a positive amount. A refund is a line with a negative quantity.
    - Net sales: gross sales minus refunds.
    - Receipts: how many different receipts have sales lines.
-2. **Sales by product**: for each product, the quantity sold and the net sales, after refunds. Highest net sales first.
+2. **Sales by product**: for each product, the quantity sold and the net sales, both after refunds (10 sold and 1 refunded shows 9). Highest net sales first.
 3. **Top 5 products** by net sales, as a bar chart. Plain HTML and CSS bars are fine.
 4. **Sales by category**: the net sales of each category, and its share of all net sales in %, with one decimal.
 5. **November only**: the export also has a few lines from 1 December. Leave them out.
+
+Short on time? Do them in order, starting with 1.
 
 Show every amount as RM with 2 decimals and a thousands separator, for example `RM 1,234.50`.
 
@@ -41,7 +43,7 @@ Show every amount as RM with 2 decimals and a thousands separator, for example `
 | `product` | `Rice 10kg` | What was sold |
 | `category` | `Groceries` | Drinks, Groceries, Fresh or Services |
 | `quantity` | `2` | How many; vegetables are sold by weight (`0.75` kg). Negative for a refund |
-| `unit_price` | `32.00` | The price of one, in RM |
+| `unit_price` | `32.00` | The price of one, in RM. A line's amount is quantity × unit_price |
 
 ## How to start
 
