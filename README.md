@@ -22,6 +22,12 @@ You have **2 hours**. There's no right or wrong: show your lead what you finish.
 4. **Sales by category**: the net sales of each category, and its share of all net sales in %, with one decimal.
 5. **November only**: the export also has a few lines from 1 December. Leave them out.
 
+Ali added three more wishes in a hurry, and some details are missing. **Don't guess.** Find out what's unclear, and ask your lead, who answers for Ali.
+
+6. **Order list for December**: what to order from his supplier, based on what sold in November.
+7. **Week by week**: net sales for each week of November.
+8. **Spend per visit**: how much a customer spends on one visit, on average.
+
 Short on time? Do them in order, starting with 1.
 
 Show every amount as RM with 2 decimals and a thousands separator, for example `RM 1,234.50`.
@@ -31,6 +37,7 @@ Show every amount as RM with 2 decimals and a thousands separator, for example `
 - `npm test` passes, with a test for every rule above.
 - After `npm start`, http://localhost:3000 shows the report.
 - The numbers on the page are the same as in your tests.
+- What you asked Ali, and his answers, are written down in `NOTES.md`.
 
 ## The data
 
